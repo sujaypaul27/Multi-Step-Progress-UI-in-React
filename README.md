@@ -1,6 +1,6 @@
 # Step Navigation Component – React
 
-LIVE DEMO :
+LIVE DEMO : https://sujaypaulminiproject2.vercel.app/
 
 ## Description
 
